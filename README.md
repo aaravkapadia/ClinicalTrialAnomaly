@@ -7,7 +7,7 @@ patients. It uses an xgboost regressor for residual analysis, SHAP for feature a
 
 - Trains an XGBoost regressor to predict 6 different lab values from patient data
 - Computes patient residuals across all lab values
-- Flags anomalies as patients with residuals that exceed 3 standard deviations + mean 
+- Flags anomalies as patients with residuals that exceed the 1.5*IQR rule
 - Explains feature contribution via SHAP
 - Creates a residual plot with projections via PCA
 
